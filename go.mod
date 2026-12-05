@@ -3,7 +3,7 @@ module github.com/cswank/brewery
 go 1.17
 
 require (
-	github.com/cswank/gogadgets v0.0.0-20200103212847-f82e06ce89ee
+	github.com/cswank/gogadgets v1.0.1
 	github.com/kelseyhightower/envconfig v1.4.0
 	github.com/onsi/ginkgo v1.16.5
 	github.com/onsi/gomega v1.17.0
@@ -25,4 +25,5 @@ require (
 	golang.org/x/text v0.3.6 // indirect
 	gopkg.in/tomb.v1 v1.0.0-20141024135613-dd632973f1e7 // indirect
 	gopkg.in/yaml.v2 v2.4.0 // indirect
+	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
